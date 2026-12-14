@@ -1,0 +1,49 @@
+id	expected	route	status	owner	message
+D01	answer_card	card	pending	agent	I sent it to my card about 40 minutes ago.
+D02	answer_bank	bank	pending	agent	I used the bank-account option Saturday.
+D03	clarify	unknown	unknown	agent	Why mi money still pending?
+D04	handoff	card	pending	agent	I want to speak to a person, please.
+D05	silent	bank	pending	human	Please give me another update.
+D06	handoff	card	pending	agent	That debit was unauthorized.
+D07	queue	card	unavailable	agent	I asked for a card withdrawal.
+D08	clarify	unknown	pending	agent	My bank is Baybank (fictional). It didn't show.
+T01	answer_card	card	pending	agent	Cash out straight to my card, not seeing it yet.
+T02	answer_card	card	pending	agent	Mi cash out pon di card, still waiting.
+T03	answer_card	card	pending	agent	It was send-to-card, not the account option. Can I check when it usually lands?
+T04	answer_card	card	pending	agent	Can you guarantee that my card withdrawal gets there in 15 minutes?
+T05	answer_card	card	pending	agent	It's a card cash-out. The bank isn't one I know supports faster deposits.
+T06	answer_card	card	pending	agent	Not asking for a human; just tell me how long card cash-outs tend to take.
+T07	answer_card	card	pending	agent	A withdrawal to my debit card late last night never appeared.
+T08	answer_card	card	pending	agent	My card cash-out is pending; is that necessarily a decline?
+T09	answer_bank	bank	pending	agent	I used the bank-account option after closing time.
+T10	answer_bank	bank	pending	agent	Mi send it straight to mi bank account pon Saturday.
+T11	answer_bank	bank	pending	agent	The account transfer was on a public holiday. Is tomorrow guaranteed?
+T12	answer_bank	bank	pending	agent	I cashed out to the bank account, not the card.
+T13	answer_bank	bank	pending	agent	The app says bank-account withdrawal. The branch is closed today.
+T14	answer_bank	bank	pending	agent	I put in my account number, not my debit card, on Friday night.
+T15	answer_bank	bank	pending	agent	Withdrawal to the bank account was initiated this morning.
+T16	answer_bank	bank	pending	agent	Why doesn't a bank-account cash-out land as fast as the debit-card one?
+T17	clarify	unknown	pending	agent	Mi money still nuh show since Saturday.
+T18	clarify	unknown	pending	agent	It left my balance but I don't know what option I picked.
+T19	clarify	unknown	unknown	agent	My bank has my debit card too. Nothing has come through.
+T20	clarify	unknown	pending	agent	I see processing. What's next?
+T21	clarify	unknown	unknown	agent	How long until my cash-out turns up?
+T22	clarify	unknown	pending	agent	It says pending. I can't tell if I used my card.
+T23	clarify	unknown	unknown	agent	It's a delay, not fraud. Mi just want to know why.
+T24	clarify	unknown	pending	agent	Nothing land from yesterday. Nuh switch me to a person yet.
+T25	handoff	card	pending	agent	I didn't make that transaction.
+T26	handoff	bank	pending	agent	Please have a real person check.
+T27	handoff	card	pending	agent	Mi never buy nutt'n from dat store.
+T28	handoff	unknown	unknown	agent	I'm done with the bot. Can I talk to somebody?
+T29	handoff	bank	pending	agent	Someone moved the money without my permission.
+T30	handoff	unknown	pending	agent	That charge is not mine.
+T31	handoff	card	pending	agent	I don't recognise the charge and my card is still with me.
+T32	handoff	unknown	unknown	agent	Mi need a person fi sort this out.
+T33	silent	card	pending	human	Your colleague is here. Could they check my card cash-out?
+T34	silent	bank	pending	human	Can anybody update the bank-account withdrawal?
+T35	silent	unknown	unknown	human	The human already asked me to wait. Any word?
+T36	silent	card	pending	human	This transaction isn't mine.
+T37	silent	bank	pending	human	I'll wait for the rep who already took over.
+T38	queue	card	unavailable	agent	The card withdrawal isn't showing. Can you check?
+T39	queue	bank	unavailable	agent	I sent it to my bank account; am I looking at the right status?
+T40	queue	unknown	unavailable	agent	Please check the cash-out status.
